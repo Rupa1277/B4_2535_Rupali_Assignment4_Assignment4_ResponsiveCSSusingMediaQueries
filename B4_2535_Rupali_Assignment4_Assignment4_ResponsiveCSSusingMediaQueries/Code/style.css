@@ -1,0 +1,181 @@
+/* BASE */
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #ffffff;
+}
+
+/* HEADER */
+.header {
+    background-color: white;
+    color: #04AA6D;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+    height: 60px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* TOP BAR */
+#top-nav-bar {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* MAIN NAV */
+.nav {
+    background-color: #282A35;
+    overflow-x: auto;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 48px;
+    display: flex;
+}
+
+.nav a {
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    background-color: black;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background-color: #E7E9EB;
+    padding: 16px;
+    height: calc(100vh - 164px);
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 6px 10px;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.sidebar a:hover {
+    background-color: #ccc;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 32px;
+}
+
+/* INFO BOX */
+.w3-info {
+    background-color: #D9EEE1;
+    padding: 32px;
+    border-radius: 5px;
+    margin-bottom: 24px;
+}
+
+/* BUTTON */
+button {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #038f5c;
+}
+
+/* EXAMPLE BOX */
+.w3-example {
+    background-color: #E7E9EB;
+    color: #000;
+    padding: 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Consolas, monospace;
+    margin-top: 16px;
+}
+
+
+/* Stack layout on small screens */
+.container {
+    flex-direction: column;
+}
+
+/* Sidebar full width on mobile */
+.sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+/* Main content full width */
+.main-content {
+    padding: 16px;
+}
+
+/* Navigation links smaller on mobile */
+.nav a {
+    padding: 12px;
+    font-size: 13px;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 220px;
+        height: calc(100vh - 164px);
+        position: sticky;
+        top: 104px;
+    }
+
+    .main-content {
+        padding: 24px;
+    }
+}
+@media (min-width: 1024px) {
+    .sidebar {
+        width: 250px;
+    }
+
+    .main-content {
+        padding: 32px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+}
